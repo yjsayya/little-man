@@ -1,0 +1,10 @@
+batches:
+  - name: app1
+    logDir: /Users/sayya/Desktop/upload/log/app1.log
+    healthCheckInterval: 8
+  - name: app2
+    logDir: /Users/sayya/Desktop/upload/log/app2.log
+    healthCheckInterval: 13
+  - name: app3
+    logDir: /Users/sayya/Desktop/upload/log/app3.log
+    healthCheckInterval: 19
